@@ -1,0 +1,57 @@
+{
+  "name": "QuoteRequest",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name of the person requesting a quote"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "project_type": {
+      "type": "string",
+      "enum": [
+        "kitchen",
+        "bathroom",
+        "full_home",
+        "other"
+      ],
+      "description": "Type of renovation project"
+    },
+    "budget": {
+      "type": "string",
+      "enum": [
+        "under_15k",
+        "15k_25k",
+        "25k_45k",
+        "45k_plus"
+      ],
+      "description": "Budget range"
+    },
+    "message": {
+      "type": "string",
+      "description": "Project details and message"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "contacted",
+        "quoted",
+        "closed"
+      ],
+      "default": "new",
+      "description": "Status of the quote request"
+    }
+  },
+  "required": [
+    "name",
+    "email"
+  ]
+}
